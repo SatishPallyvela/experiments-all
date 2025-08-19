@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart'; // to have related flutter components
 
 class Exp2aPage extends StatelessWidget {
   const Exp2aPage({super.key});
